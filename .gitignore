@@ -1,0 +1,23 @@
+# Python 字节码缓存
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 环境与凭据
+.streamlit/secrets.toml
+.env
+
+# 系统/编辑器生成文件
+.DS_Store
+Thumbs.db
+
+# 备份文件
+*.bak
+
+# FoldX 及 YASARA FoldX 插件：第三方专有软件，许可禁止再分发，不纳入公开仓库
+# （文件仍保留在本地用于运行；其他用户请按 README 从官网获取）
+/resources/foldx*
+/resources/pthreadVC2.dll
+/resources/rotabase.txt
+/resources/yasaraPlugin/
+/resources/yasaraPlugin.zip
